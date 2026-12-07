@@ -1,5 +1,9 @@
 # makefun-boost-x-daily-20261207-2000
 
+[![make.fun · boost-x-daily-20261207-2000](https://make.fun/badge/boost-x-daily-20261207-2000.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261207-2000/yuyan5319-crypto/makefun-boost-x-daily-20261207-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261207-2000/yuyan5319-crypto/makefun-boost-x-daily-20261207-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261207-2000?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261207-2000)
+
 Four quote posts for make.fun's "Boost make.fun's newest posts on X" bounty ($100 shared by the top 50, entries close 2026-12-08T20:00:00Z). Each draft answers a different @makefunai post from the pool — the Aura landing-page builder, the Comnyang pixel cat, the Orion AI insurance CRM and the GainFrame body-fat app — carries @makefunai and one of the account's four play codes, and is written for that post specifically instead of repeating one generic line. Places go by the reposts, quotes and likes the four posts draw by the deadline: 2 points per repost or quote, 1 per like, views only breaking ties.
 
 ## Run it
